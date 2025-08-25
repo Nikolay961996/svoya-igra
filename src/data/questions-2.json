@@ -1,0 +1,144 @@
+{
+  "themes": [
+    {
+      "id": 1,
+      "name": "Вопросы от родителей. Творчество",
+      "questions": [
+        {
+          "id": 1,
+          "price": 100,
+          "type": "image",
+          "text": "Кто был первым наставником Веры по акварельной живописи?",
+          "media": "/media/image/first-teacher.jpg",
+          "answer": "т.Люда Евстафьева"
+        },
+        {
+          "id": 2,
+          "price": 200,
+          "type": "text",
+          "text": "Про кого или про что была первая Верина сольная песня на сцене?",
+          "answer": "Про осень",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/first-vera-song.mp4"
+        },
+        {
+          "id": 3,
+          "price": 300,
+          "type": "image",
+          "text": "Кого Вера нарисовала на этом портрете?",
+          "media": "/media/image/portret.jpg",
+          "answer": "т.Люда Евстафьева"
+        },
+        {
+          "id": 4,
+          "price": 400,
+          "type": "text",
+          "text": "Какой музыкальный инструмент освоила Вера?",
+          "answer": "Флейта",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/learned-music-instrument.mp4"
+        },
+        {
+          "id": 5,
+          "price": 500,
+          "type": "image",
+          "text": "Как называется это полотно известного в наших кругах художника?",
+          "media": "/media/image/polotno.jpg",
+          "answer": "«Ночной город»"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Вопросы от родителей. Работа",
+      "questions": [
+        {
+          "id": 1,
+          "price": 100,
+          "type": "text",
+          "text": "Вера работала в 2012 году продавщицей этого популярного напитка, которую часто покупают в жару. Назовите напиток.",
+          "answer": "Квас",
+          "answerMediaType": "image",
+          "answerMedia": "/media/image/drink-profession.jpg"
+        },
+        {
+          "id": 2,
+          "price": 200,
+          "type": "text",
+          "text": "В роли хариографа Вера в детстве поставила танец и станцевала под свою любимую песню. Назовите песню.",
+          "answer": "Песня разбойников (Бременские музыканты)",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/liked-dance.mp4"
+        },
+        {
+          "id": 3,
+          "price": 300,
+          "type": "text",
+          "text": "У кого Вера работала Рикшей?",
+          "answer": "У Джека",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/riksha.mp4"
+        },
+        {
+          "id": 4,
+          "price": 400,
+          "type": "text",
+          "text": "«Я упала с сеновала» - кому такую прическу сделала Вера?",
+          "answer": "Домику - ключнице",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/i-droped-from-senoval.mp4"
+        },
+        {
+          "id": 5,
+          "price": 500,
+          "type": "text",
+          "text": "Кем работала Вера в 'Логове маньяка' и помогала избавиться от определенного рода проблем?",
+          "answer": "Дефектолого",
+          "answerMediaType": "image",
+          "answerMedia": "/media/image/logovo-manyaka.jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Вопросы от именинника. Я хочу или нет ...",
+      "questions": [
+        {
+          "id": 1,
+          "price": 100,
+          "type": "text",
+          "text": "Что Вера делает лучше всего:  А.готовит десерты Б.жарит молоки  В.пишет дипломную работу  Г.вышивает крестиком",
+          "answer": ""
+        },
+        {
+          "id": 2,
+          "price": 200,
+          "type": "text",
+          "text": "Самая большая ценность в жизни Веры:  А.денежки  Б.вкусная еда  В.семья  Г.образование",
+          "answer": ""
+        },
+        {
+          "id": 3,
+          "price": 300,
+          "type": "text",
+          "text": "Кем мечтала стать в детстве?  А.балериной  Б.врачом  В.космонавтом  Г.пожарным",
+          "answer": ""
+        },
+        {
+          "id": 4,
+          "price": 400,
+          "type": "text",
+          "text": "10. Чего боится больше  А.ездить за рулём автомобиля  Б.крыс  В.тараканов  Г.сестру в потоке идей",
+          "answer": ""
+        },
+        {
+          "id": 5,
+          "price": 500,
+          "type": "text",
+          "text": "Кто в детстве обижал: А.соседи  Б.родственники  В.мальчишки из садика  Г.кошка",
+          "answer": ""
+        }
+      ]
+    }
+  ]
+}

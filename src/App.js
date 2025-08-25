@@ -3,7 +3,7 @@ import GameBoard from './components/GameBoard';
 import QuestionModal from './components/QuestionModal';
 import Scoreboard from './components/Scoreboard';
 import PlayerList from './components/PlayerList';
-import questionsData from './data/questions.json';
+import questionsData from './data/questions-1.json'; // -2
 import playersData from './data/players.json';
 import './styles/App.css';
 
