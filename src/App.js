@@ -11,6 +11,7 @@ function App() {
   const [themes, setThemes] = useState([]);
   const [players, setPlayers] = useState([]);
   const [usedQuestions, setUsedQuestions] = useState([]);
+  const [currentTheme, setCurrentTheme] = useState(null);
   const [currentQuestion, setCurrentQuestion] = useState(null);
   const [showScoreboard, setShowScoreboard] = useState(false);
 
@@ -19,8 +20,9 @@ function App() {
     setPlayers(playersData);
   }, []);
 
-  const handleQuestionSelect = (question) => {
+  const handleQuestionSelect = (question, theme) => {
     setCurrentQuestion(question);
+    setCurrentTheme(theme);
   };
 
   const handleAnswer = (playerId, points, isCorrect) => {
@@ -34,8 +36,9 @@ function App() {
       );
     }
     
-    setUsedQuestions(prev => [...prev, currentQuestion.id]);
+    setUsedQuestions(prev => [...prev, `cell-${currentTheme.id}-${currentQuestion.id}`]);
     setCurrentQuestion(null);
+    setCurrentTheme(null);
   };
 
   const handleScoreChange = (playerId, points) => {

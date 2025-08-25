@@ -7,13 +7,13 @@ const GameBoard = ({ themes, usedQuestions, onQuestionSelect }) => {
         <div key={theme.id} className="theme-row">
           <div className="theme-title">{theme.name}</div>
           {theme.questions.map(question => {
-            const isUsed = usedQuestions.includes(question.id);
+            const isUsed = usedQuestions.includes(`cell-${theme.id}-${question.id}`);
             
             return (
               <div
-                key={question.id}
+                key={`cell-${theme.id}-${question.id}`}
                 className={`question-cell ${isUsed ? 'used' : ''}`}
-                onClick={!isUsed ? () => onQuestionSelect(question) : undefined}
+                onClick={!isUsed ? () => onQuestionSelect(question, theme) : undefined}
               >
                 {isUsed ? '' : question.price}
               </div>
