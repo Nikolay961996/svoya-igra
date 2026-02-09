@@ -19,8 +19,12 @@ function App() {
     setPlayers(playersData);
   }, []);
 
-  const handleQuestionSelect = (question) => {
-    setCurrentQuestion(question);
+  const handleQuestionSelect = (question, themeIndex, questionIndex) => {
+    setCurrentQuestion({
+      question,
+      themeIndex,
+      questionIndex
+    });
   };
 
   const handleAnswer = (playerId, points, isCorrect) => {
@@ -34,7 +38,8 @@ function App() {
       );
     }
     
-    setUsedQuestions(prev => [...prev, currentQuestion.id]);
+    const key = `${currentQuestion.themeIndex}-${currentQuestion.questionIndex}`;
+    setUsedQuestions(prev => [...prev, key]);
     setCurrentQuestion(null);
   };
 
@@ -80,7 +85,7 @@ function App() {
 
       {currentQuestion && (
         <QuestionModal
-          question={currentQuestion}
+          question={currentQuestion.question}
           players={players}
           onAnswer={handleAnswer}
           onClose={() => setCurrentQuestion(null)}
