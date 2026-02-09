@@ -1,180 +1,152 @@
 {
   "themes": [
     {
-      "name": "Вопросы от Светланы. Детство",
+      "name": "Вопросы от мамы. Детство",
       "questions": [
         {
           "price": 100,
-          "type": "image",
-          "media": "/media/image/whos-vera.jpg",
-          "text": "Кто из изображенных на фото - Вера",
-          "answer": "Крайняя слева"
+          "type": "text",
+          "text": "Где Катя родилась? (п.Монгохто-военный гарнизон, г.Хабаровск, г.Москва)",
+          "answer": "Г.Хабаровск"
         },
         {
           "price": 200,
           "type": "text",
-          "text": "Будучи дегустатором Вера дала название этому продукту «патёнка». Назовите этот продукт.",
-          "answer": "Сгущенка",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/patenka.mp4"
+          "text": "Во сколько лет Катя пошла в школу? (6.5, 7, 6)",
+          "answer": "6.5"
         },
         {
           "price": 300,
           "type": "text",
-          "text": "Какую команду подавала Катя Вере, когда они катались на велосипеде?",
-          "answer": "Поворачивай!",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/comanda-velosipeda.mp4"
+          "text": "Сколько букв знала и умела находить на кубике с буквами Катя в 1.5 года? (не знала, 2, 14 букв)",
+          "answer": "14 букв"
         },
         {
           "price": 400,
           "type": "text",
-          "text": "«Дергается, не хочет, чтоб снимали» - про какую вкуснятину так сказала Вера",
-          "answer": "Рыбки",
+          "text": "Любимое Катино занятие в 4 года",
+          "answer": "петь и танцевать",
           "answerMediaType": "video",
-          "answerMedia": "/media/video/dergaetsa.mp4",
+          "answerMedia": "/media/video/likeble-lesson.mp4",
           "special": "кот в мешке"
         },
         {
           "price": 500,
           "type": "text",
-          "text": "Какая прическа была у Веры на первый день рождения?",
-          "answer": "Антенка с голубой ленточкой",
+          "text": "Катин рисунок взяли на выставку в 1 классе, что было нарисовано?",
+          "answer": "дом с трубой",
           "answerMediaType": "video",
-          "answerMedia": "/media/video/pricheska.mp4",
+          "answerMedia": "/media/video/6-answer.mp4"
+        }
+      ]
+    },
+    {
+      "name": "Вопросы от мамы. Юность, почти",
+      "questions": [
+        {
+          "price": 100,
+          "type": "text",
+          "text": "Что делала Катя в 1999 году летом, когда две бабушки и дедушка пели песни?",
+          "answer": "собирала на мари (болоте) ягоду морошку",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/7-answer.mp4"
+        },
+        {
+          "price": 200,
+          "type": "text",
+          "text": "Любимые увлечения в 13 лет",
+          "answerMedia": "/media/video/8-answer.mp4",
+          "answer": "плаванье, кататься на велике, баскетбол"
+        },
+        {
+          "price": 300,
+          "type": "text",
+          "text": "Любимые предметы в школе в 7 классе",
+          "answer": "геометрия, английский",
+          "answerMedia": "/media/video/9a.mp4"
+        },
+        {
+          "price": 400,
+          "type": "text",
+          "text": "Первые честно заработанные деньги-где и когда заработала?",
+          "answer": "Игра на аккордеоне для д.Кости Лысенко – платил конфетами и деньгами",
+          "answerMedia": "/media/video/10a.mp4"
+        },
+        {
+          "price": 500,
+          "type": "video",
+          "media": "/media/video/where-to-go-1.mp4",
+          "text": "Куда идет Катя зимой по тайге",
+          "answer": "на пирс, на рыбылку",
+          "answerMediaType": "video",
+          "answerMedia": "/media/video/where-to-go-2.mp4",
           "special": "аукцион"
         }
       ]
     },
     {
-      "name": "Вопросы от Светланы. Юность",
+      "name": "Вопросы от мамы. Разное",
       "questions": [
         {
           "price": 100,
           "type": "text",
-          "text": "Какую вкусняшку приготовила Вера Артему на День Рождение по теме «Гарри Поттер»?",
-          "answer": "Письма из Хогвартса",
-          "answerMediaType": "image",
-          "answerMedia": "/media/image/potter-sweets.jpg"
+          "text": "Первая видеосъемка на невиданную ранее видеокамеру, что сняла Катя?",
+          "answerMedia": "/media/video/11a.mp4",
+          "answer": "квартира, рука, автопортрет, Песня Веры"
         },
         {
           "price": 200,
-          "type": "image",
-          "text": "Из какой ткани сделана верхняя часть спецодежды Веры",
-          "media": "/media/image/super-dress.jpg",
-          "answer": "Из мусорного пакета"
+          "type": "text",
+          "text": "РНТ что это такое?",
+          "answer": "русское народное творчество, ансамбль русской песни, выступали с коллективом, занимали первые места в Ванино, Совгавани",
+          "answerMedia": "/media/video/12a.mp4"
         },
         {
           "price": 300,
-          "type": "text",
-          "text": "В 2022 году так нестандартно поздравила Катя Веру при помощи этого инструмента. Назовите этот инструмент.",
-          "answer": "Аккардеон",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/katya-present.mp4"
+          "type": "image",
+          "text": "Где сделано это фото?",
+          "media": "/media/image/13.jpg",
+          "answer": "Крым, Ласточкино гнездо, 2005 год"
         },
         {
           "price": 400,
-          "type": "text",
-          "text": "Этот подарок сделала Вера Артему. Артем назвал это самой лучшей вещью в мире. Что это за вещь?",
-          "answer": "Книга 'Дневник 3'",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/the-best-present.mp4"
+          "type": "image",
+          "text": "Где сделано это фото?",
+          "media": "/media/image/14.jpg",
+          "answer": "Москва, 1997 год., едем в отпуск в Чебоксары"
         },
         {
           "price": 500,
           "type": "image",
-          "text": "Для чего Вера фотографировала эти многочисленные предметы?",
-          "media": "/media/image/boots.jpg",
-          "answer": "Дипломная работа",
-          "answerMediaType": "image",
-          "answerMedia": "/media/image/diploma.jpg"
+          "text": "Что собирали мама с Катей и набрали полное ведро?",
+          "media": "/media/image/15.png",
+          "answer": "ягоду бруснику"
         }
       ]
     },
     {
-      "name": "Вопросы от Светланы. Творчество",
+      "name": "Вопросы от мамы. Разное",
       "questions": [
-        {
-          "price": 100,
-          "type": "image",
-          "text": "Кто был первым наставником Веры по акварельной живописи?",
-          "media": "/media/image/first-teacher.jpg",
-          "answer": "т.Люда Евстафьева"
-        },
-        {
-          "price": 200,
-          "type": "text",
-          "text": "Про кого или про что была первая Верина сольная песня на сцене?",
-          "answer": "Про осень",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/first-vera-song.mp4"
-        },
         {
           "price": 300,
           "type": "image",
-          "text": "Кого Вера нарисовала на этом портрете?",
-          "media": "/media/image/portret.jpg",
-          "answer": "т.Люда Евстафьева"
+          "text": "Что за памятное фото? При каких обстоятельствах оно сделано?",
+          "media": "/media/image/16.png",
+          "answer": "Катя с Ильей Контанистовым заняли призовое место на краевом музыкальном конкурсе в г.Хабаровске"
         },
         {
           "price": 400,
-          "type": "text",
-          "text": "Какой музыкальный инструмент освоила Вера?",
-          "answer": "Флейта",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/learned-music-instrument.mp4"
-        },
-        {
-          "price": 500,
           "type": "image",
-          "text": "Как называется это полотно известного в наших кругах художника?",
-          "media": "/media/image/polotno.jpg",
-          "answer": "«Ночной город»"
-        }
-      ]
-    },
-    {
-      "name": "Вопросы от Светланы. Работа",
-      "questions": [
-        {
-          "price": 100,
-          "type": "text",
-          "text": "Вера работала в 2012 году продавщицей этого популярного напитка, которую часто покупают в жару. Назовите напиток.",
-          "answer": "Квас",
-          "answerMediaType": "image",
-          "answerMedia": "/media/image/drink-profession.jpg"
-        },
-        {
-          "price": 200,
-          "type": "text",
-          "text": "В роли хариографа Вера в детстве поставила танец и станцевала под свою любимую песню. Назовите песню.",
-          "answer": "Песня разбойников (Бременские музыканты)",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/liked-dance.mp4"
-        },
-        {
-          "price": 300,
-          "type": "text",
-          "text": "У кого Вера работала Рикшей?",
-          "answer": "У Джека",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/riksha.mp4"
-        },
-        {
-          "price": 400,
-          "type": "text",
-          "text": "«Я упала с сеновала» - кому такую прическу сделала Вера?",
-          "answer": "Домику - ключнице",
-          "answerMediaType": "video",
-          "answerMedia": "/media/video/i-droped-from-senoval.mp4"
+          "text": "Где сделано это фото?",
+          "media": "/media/image/17.jpg",
+          "answer": "Ялта, по дороге на пляж, 2005 год"
         },
         {
           "price": 500,
           "type": "text",
-          "text": "Кем работала Вера в 'Логове маньяка' и помогала избавиться от определенного рода проблем?",
-          "answer": "Дефектолого",
-          "answerMediaType": "image",
-          "answerMedia": "/media/image/logovo-manyaka.jpg"
+          "text": "Первое упоминание о Кате в газете",
+          "answer": "март 2007, газета «Мое побережье», статья «Любимый пилигрим»",
+          "answerMedia": "/media/image/18a.jpg"
         }
       ]
     }
